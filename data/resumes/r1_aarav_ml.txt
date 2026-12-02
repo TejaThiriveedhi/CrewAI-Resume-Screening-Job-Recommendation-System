@@ -1,0 +1,9 @@
+Aarav Mehta
+Machine Learning Engineer | 4 years experience
+Education: M.Tech Computer Science, IIT Bombay
+
+Skills: Python, PyTorch, TensorFlow, scikit-learn, MLOps, Docker, Kubernetes, AWS SageMaker, SQL, NLP, Computer Vision
+
+Experience:
+- ML Engineer, VisionAI (2022-present): Built and deployed image classification models serving 2M requests/day; cut inference latency 40% with model quantization; set up CI/CD and monitoring for ML pipelines.
+- Data Scientist, RetailCo (2020-2022): Built demand forecasting models; A/B tested recommendation features.

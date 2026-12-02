@@ -1,0 +1,9 @@
+Priya Nair
+Frontend Developer | 3 years experience
+Education: B.E. Information Technology, Anna University
+
+Skills: JavaScript, TypeScript, React, Redux, HTML, CSS, Tailwind, Jest, Figma, REST APIs, Webpack
+
+Experience:
+- Frontend Developer, ShopSphere (2022-present): Built responsive e-commerce UI in React/TypeScript; improved Lighthouse performance score from 62 to 91; wrote unit tests with Jest.
+- Junior Web Developer, PixelWorks (2021-2022): Delivered 10+ marketing sites with HTML/CSS/JS.

@@ -1,0 +1,9 @@
+Sneha Kapoor
+Data Scientist | 2 years experience
+Education: M.Sc. Statistics, University of Delhi
+
+Skills: Python, R, pandas, scikit-learn, SQL, Tableau, Statistics, A/B Testing, XGBoost, Power BI
+
+Experience:
+- Data Scientist, InsightBank (2023-present): Built churn prediction model (AUC 0.87); created executive dashboards in Tableau; ran A/B tests for product features.
+- Data Analyst Intern, MarketLens (2022-2023): SQL reporting and exploratory analysis.

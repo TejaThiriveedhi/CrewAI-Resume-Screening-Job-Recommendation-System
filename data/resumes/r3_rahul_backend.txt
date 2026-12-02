@@ -1,0 +1,9 @@
+Rahul Verma
+Backend Engineer | 6 years experience
+Education: B.Tech Computer Engineering, NIT Trichy
+
+Skills: Java, Spring Boot, Python, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Microservices, System Design
+
+Experience:
+- Senior Backend Engineer, FinPay (2021-present): Designed payment microservices handling 5k TPS; migrated monolith to Kubernetes; mentored 3 engineers.
+- Software Engineer, CloudNest (2018-2021): Built REST APIs and Kafka event pipelines.

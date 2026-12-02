@@ -1,0 +1,4 @@
+Frontend Developer
+Must have: JavaScript/TypeScript, React, HTML, CSS, REST APIs, unit testing.
+Nice to have: Redux, Tailwind, Figma, web performance optimization.
+Experience: 2-4 years. Build responsive, accessible user interfaces.

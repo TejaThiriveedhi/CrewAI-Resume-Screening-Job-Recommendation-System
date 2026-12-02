@@ -1,0 +1,4 @@
+Senior Backend Engineer
+Must have: Java or Python, Spring Boot or FastAPI, PostgreSQL, microservices, Docker, Kubernetes, system design.
+Nice to have: Kafka, Redis, AWS.
+Experience: 5+ years. Design scalable, high-throughput services and mentor junior engineers.

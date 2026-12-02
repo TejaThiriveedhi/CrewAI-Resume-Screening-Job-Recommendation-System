@@ -1,0 +1,4 @@
+Machine Learning Engineer
+Must have: Python, PyTorch or TensorFlow, MLOps, Docker, model deployment, cloud (AWS/GCP).
+Nice to have: Kubernetes, NLP or computer vision, model optimization.
+Experience: 3-5 years. Productionize ML models and own their monitoring and CI/CD.

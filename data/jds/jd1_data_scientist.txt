@@ -1,0 +1,4 @@
+Data Scientist
+Must have: Python, SQL, statistics, scikit-learn, A/B testing, data visualization (Tableau or Power BI).
+Nice to have: XGBoost, R, experimentation platforms.
+Experience: 2-4 years. Build predictive models and communicate insights to business stakeholders.

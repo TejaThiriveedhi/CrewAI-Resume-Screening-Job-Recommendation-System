@@ -1,0 +1,9 @@
+Karan Singh
+Full-Stack Developer | 3 years experience
+Education: B.Sc. Computer Science, Pune University
+
+Skills: JavaScript, React, Node.js, Express, MongoDB, Python, Flask, basic scikit-learn, Docker, Git
+
+Experience:
+- Full-Stack Developer, StartupHub (2022-present): Built React dashboards and Node.js APIs; added a Flask microservice wrapping a simple recommendation model.
+- Freelance Developer (2021-2022): Web apps for small businesses.
